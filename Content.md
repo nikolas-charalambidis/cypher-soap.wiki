@@ -1,2 +1,0 @@
-1. [Augustus cipher](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations#1-augustus-cipher)
-2. [Caesar cipher](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations#2-caesar-cipher)
