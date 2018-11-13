@@ -1,6 +1,7 @@
 # Contents
 1. [Augustus cipher](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations#1-augustus-cipher)
 2. [Caesar cipher](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations#2-caesar-cipher)
+3. [Morse code](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations/_edit#3-morse-code)
 
 # 1. [Augustus cipher](https://en.wikipedia.org/wiki/Caesar_cipher#History_and_usage)
 
@@ -44,7 +45,7 @@ Sample response:
 
 # 2. [Caesar cipher](https://en.wikipedia.org/wiki/Caesar_cipher)
 
-## 2.1. Encrypton
+## 2.1. Encryption
 - `encrypt` is a string to be encrypted. Must match `[A-Za-z ]+`.
 - `shift` is a shift index number. Must match `[0-9]+` and be larger than or equal `0` and smaller than [`Integer.MAX_VALUE`](https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html#MAX_VALUE).
 
@@ -84,4 +85,44 @@ Expected response:
 <ns2:CaesarDecryptResponse xmlns:ns2="https://fis.vse.cz/">
     <ns2:decrypted>HELLO WORLD</ns2:decrypted>
 </ns2:CaesarDecryptResponse>
+```
+
+# 3. [Morse code](https://en.wikipedia.org/wiki/Morse_code)
+
+## 3.1. Encryption
+- `encrypt` is a string to be encrypted. Must match `[A-Za-z ]+`.
+
+Sample request:
+
+```xml
+<fis:MorseEncryptRequest>
+    <fis:encrypt>Hello world</fis:encrypt>
+</fis:MorseEncryptRequest>
+```
+
+Expected result:
+
+```xml
+<ns2:MorseEncryptResponse xmlns:ns2="https://fis.vse.cz/">
+    <ns2:encrypted>.... . .-.. .-.. --- / .-- --- .-. .-.. -..</ns2:encrypted>
+</ns2:MorseEncryptResponse>
+```
+
+## 3.2. Decryption
+- `decrypt` is a string to be decrypted. Must match `[\\.\\-/ ]+` and be consisted of morse alphabet valid letters.
+
+Sample request: 
+
+```xml
+<fis:MorseDecryptRequest>
+    <fis:decrypt>.... . .-.. .-.. --- / .-- --- .-. .-.. -..</fis:decrypt>
+</fis:MorseDecryptRequest>
+```
+
+Expected result:
+
+```xml
+<ns2:MorseDecryptResponse xmlns:ns2="https://fis.vse.cz/">
+    <ns2:decrypted>HELLO WORLD</ns2:decrypted>
+</ns2:MorseDecryptResponse>
 ```
