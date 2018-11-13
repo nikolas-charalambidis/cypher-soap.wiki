@@ -4,7 +4,7 @@
 3. [Morse code](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations/Operations#3-morse-code)
 4. [Polybius square](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations#4-polybius-square)
 5. [Gronsfeld cipher](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations#5-gronsfeld-cipher)
-6. [Vigenère code](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations#6-vigenere-cipher)
+6. [Vigenère code](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations#6-vigen%C3%A8re-cipher)
 
 # 1. [Augustus cipher](https://en.wikipedia.org/wiki/Caesar_cipher#History_and_usage)
 
