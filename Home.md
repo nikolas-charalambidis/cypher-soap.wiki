@@ -1,3 +1,3 @@
-Welcome to the UNIM-4IT475-SoapWS Wiki.
+Welcome to the 4IT475 SoapWS Wiki.
 
-See the [README.md](https://github.com/NicharNET/UNIM-4IT475-SoapWS/blob/master/README.md) for all the important information or list all the [Operations](https://github.com/NicharNET/UNIM-4IT475-SoapWS/wiki/Operations).
+See the [README.md](https://github.com/Nikolas-Charalambidis/4IT475/blob/master/README.md) for all the important information or list all the [Operations](https://github.com/Nikolas-Charalambidis/4IT475/wiki/Operations).
